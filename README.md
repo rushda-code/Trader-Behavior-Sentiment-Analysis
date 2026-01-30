@@ -1,4 +1,4 @@
-# Trader Behavior vs Market Sentiment Analysis
+# Trader Behavior Sentiment Analysis
 -------
 
 ## Project Overview
